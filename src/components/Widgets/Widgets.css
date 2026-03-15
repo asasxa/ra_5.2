@@ -1,0 +1,64 @@
+.widgets {
+  width: max-content;
+  padding: 0 1.75rem;
+  display: flex;
+  gap: 4.375rem;
+}
+.widgets__left-column, .widgets__center-column, .widgets__right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.widget-header {
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #0f64c8;
+}
+.widget-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.weather-widget__temperature { font-size: 2rem; }
+.weather-widget__icon { width: 3.125rem; }
+.visited-section__item a { font-weight: 500; }
+.teleprogram-section__live {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+  padding: 0 0.5rem;
+  border: none;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: white;
+  background: linear-gradient(145deg, #00e9ff, #005eff);
+  cursor: pointer;
+}
+.teleprogram-section__live:before {
+  position: absolute;
+  content: "";
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+  background: linear-gradient(215deg, #00e9ff, #005eff);
+}
+.teleprogram-section__live, .teleprogram-section__live:before { border-radius: 4px; }
+.teleprogram-section__live:hover:before { opacity: 1; }
+.teleprogram-section__live span { margin-right: 0.5rem; }
+.live-section__icon {
+  font-size: 0.75rem;
+  color: #0f64c8;
+}
+.teleprogram-section__channel, .live-section__channel { color: #8f8f8f; }
+.teleprogram-section__item, .live-section__item {
+  display: flex;
+  gap: 0.75rem;
+}

@@ -1,0 +1,50 @@
+.header {
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.news-section__header { padding: 0 1.75rem 0.25rem; }
+.news-section__header, .news-section__titles { align-items: baseline; }
+.news-section__title {
+  font-weight: 500;
+  font-size: 1.125rem;
+  color: #6ea5dc;
+}
+.news-section__title.active { color: #0f5ab4; }
+.news-section__time {
+  font-size: 0.875rem;
+  color: #8f8f8f;
+}
+.news-section__list { flex-direction: column; }
+.news-item__icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  font-size: 0.9125rem;
+}
+.news-section__currency-rates { padding: 0.25rem 1.75rem 0; }
+.currency-rate__title { font-weight: 500; }
+.currency-rate__dynamics.positive { color: #009900; }
+.currency-rate__dynamics.negative { color: #cc0000; }
+.news-section__header,
+.news-section__titles,
+.news-section__list,
+.news-item,
+.news-section__currency-rates,
+.currency-rate {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.banner-section__image {
+  width: 5.625rem;
+  height: 5.625rem;
+  margin-bottom: 0.5rem;
+}
+.banner-section__title {
+  margin-bottom: 0.25rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #0f5ab4;
+}
+.banner-section__description { font-size: 0.875rem; }
